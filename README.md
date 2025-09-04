@@ -45,4 +45,4 @@
 
 1. Clone the repository:  
    ```bash
-   git clone https://github.com/DevGloriaa/Fountain-of-Gold.git
+   git clone https://github.com/DevGloriaa/MathFunZone.git
